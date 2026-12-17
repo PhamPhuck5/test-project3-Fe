@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import CaTrucCard from '../../components/CaTrucCard';
+import ThongBaoThanhCong from '../../components/ThongBaoThanhCong';
 
 const LichTrucCLB = () => {
   const [showSuccess, setShowSuccess] = useState(false);
@@ -31,11 +32,7 @@ const LichTrucCLB = () => {
       />
 
       {/* Thông báo đăng ký thành công */}
-      {showSuccess && (
-        <div className="mt-4 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg">
-          Đăng ký thành công
-        </div>
-      )}
+      <ThongBaoThanhCong visible={showSuccess} />
     </div>
   );
 };
