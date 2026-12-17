@@ -75,6 +75,14 @@ const MainLayout = () => {
                     <Link to="/finance/bills" className={`flex items-center px-4 py-3 text-sm font-medium rounded-r-full transition-all duration-200 ${isActive('/finance')}`}>
                         <span className="mr-3 text-xl">💰</span> Thu phí & Hóa đơn
                     </Link>
+
+                    {/* 5. LỊCH TRỰC CLB */}
+                    <div className="mt-6 mb-2 px-4 text-xs font-bold text-blue-400 uppercase tracking-widest opacity-80">
+                        Câu lạc bộ
+                    </div>
+                    <Link to="/lich-truc-clb" className={`flex items-center px-4 py-3 text-sm font-medium rounded-r-full transition-all duration-200 ${isActive('/lich-truc-clb')}`}>
+                        <span className="mr-3 text-xl">📅</span> Lịch trực CLB
+                    </Link>
                     
                 </nav>
 

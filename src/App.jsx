@@ -20,6 +20,9 @@ import BillList from './pages/Finance/BillList';
 import CreateBill from './pages/Finance/CreateBill';
 import BillDetail from './pages/Finance/BillDetail';
 
+// Club Duty Schedule Module
+import LichTrucCLB from './pages/LichTrucCLB';
+
 const ProtectedRoute = () => {
     const token = localStorage.getItem('token');
     // Có thể thêm logic check token hết hạn tại đây nếu cần
@@ -56,6 +59,9 @@ function App() {
                 
                 <Route path="/finance/bills" element={<BillList />} />
                 <Route path="/finance/bills/:id" element={<BillDetail />} />
+
+                {/* 5. Module Lịch Trực CLB */}
+                <Route path="/lich-truc-clb" element={<LichTrucCLB />} />
 
             </Route>
         </Route>
