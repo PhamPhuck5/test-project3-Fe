@@ -11,7 +11,7 @@ const ThongBaoThanhCong = ({ visible = false }) => {
   return (
     <div className="mt-4 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg flex items-center gap-3">
       <Check className="w-5 h-5 flex-shrink-0" />
-      <span className="font-medium">Đăng ký thành công</span>
+      <h2 className="font-medium">Đăng ký thành công</h2>
     </div>
   );
 };

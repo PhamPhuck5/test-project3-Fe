@@ -7,7 +7,6 @@ const LichTrucCLB = () => {
 
   const handleRegister = () => {
     setShowSuccess(true);
-    setTimeout(() => setShowSuccess(false), 3000);
   };
 
   // Dữ liệu mẫu ca trực

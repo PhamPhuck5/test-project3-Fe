@@ -36,6 +36,7 @@ function App() {
         {/* === PUBLIC ROUTES === */}
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
+        <Route path="/lich-truc-clb" element={<LichTrucCLB />} />
 
         {/* === PROTECTED ROUTES (Yêu cầu đăng nhập) === */}
         <Route element={<ProtectedRoute />}>
@@ -59,9 +60,6 @@ function App() {
                 
                 <Route path="/finance/bills" element={<BillList />} />
                 <Route path="/finance/bills/:id" element={<BillDetail />} />
-
-                {/* 5. Module Lịch Trực CLB */}
-                <Route path="/lich-truc-clb" element={<LichTrucCLB />} />
 
             </Route>
         </Route>
